@@ -7,4 +7,5 @@ This project is a simplified front-end clone of Netflix. It aims to replicate th
 2) Navigate to the cloned repository and run the netflix.html file
 
 
-Live site: https://navadeep15.github.io/Netflix-clone/
+Live site: https://harshit4107.github.io/Netflix-clone/
+
